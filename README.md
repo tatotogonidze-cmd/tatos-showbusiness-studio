@@ -12,6 +12,7 @@
 | **[AV-STANDARD-KA.md](./AV-STANDARD-KA.md)** | **აუდიო-ვიდეო ხარისხის კანონი:** `Keyframe-First` პრინციპი, იდენტობის უწყვეტობა, `24/30/60 FPS` წესები, ნულოვანი დრიფტი და `-14 LUFS` სტანდარტი |
 | **[av_agents/](./av_agents/)** | **Python CLI და Read-Only QA სენსორები:** აგენტების რეესტრი და FFmpeg-ზე დაფუძნებული ავტომატური აუდიტორი (`cadence`, `LUFS`, `bt709`, `FastStart`) |
 | **[scripts/master_2k_60fps_rife.ps1](./scripts/master_2k_60fps_rife.ps1)** | **GPU მასტერინგის სკრიპტი:** სცენებად დაყოფილი `RIFE v4.6 Vulkan (60 FPS)` + `2K QHD CAS` + `NVENC HQ` |
+| **[BLENDER-CYCLES-RTX4070-KA.md](./BLENDER-CYCLES-RTX4070-KA.md)** | **Blender Cycles რენდერის პარამეტრები `RTX 4070`-ისთვის:** `OptiX`, `2K 60 FPS`, კადრებიდან გაგრძელება ([სკრიპტი](./scripts/blender_cycles_rtx4070.py)) |
 | **[CASE-STUDY-01-KA.md](./CASE-STUDY-01-KA.md)** | **პრაქტიკული კეისი #1 („დანი და დენი — პულტიანი კაბრიოლეტი“):** რამ იმუშავა იდეალურად და რა შეცდომები აღმოვაჩინეთ რეალურ წარმოებაში |
 
 ---
